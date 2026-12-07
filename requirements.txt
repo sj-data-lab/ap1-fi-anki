@@ -1,0 +1,5 @@
+genanki==0.13.1
+chevron==0.14.0
+frozendict==2.5.1
+PyYAML==6.0.3
+cached-property==2.0.1

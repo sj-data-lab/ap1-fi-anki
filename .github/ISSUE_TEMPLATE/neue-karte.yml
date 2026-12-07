@@ -1,0 +1,27 @@
+name: Neue Karte vorschlagen
+description: Ein AP1-Thema fehlt im Stapel.
+title: "Neue Karte: "
+labels: ["neue karte"]
+body:
+  - type: input
+    id: vorderseite
+    attributes:
+      label: Frage (Vorderseite)
+    validations:
+      required: true
+  - type: textarea
+    id: rueckseite
+    attributes:
+      label: Antwort (Rückseite)
+      description: In eigenen Worten, bitte nicht aus Büchern oder Prüfungen abschreiben.
+    validations:
+      required: true
+  - type: input
+    id: thema
+    attributes:
+      label: Passender Unterstapel
+      description: z. B. "06 Netzwerke & Protokolle"
+  - type: input
+    id: quelle
+    attributes:
+      label: Quelle

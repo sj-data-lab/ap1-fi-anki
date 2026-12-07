@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AP1 FI ab 2025 – Anki-Karten</title>
+<meta name="description" content="342 inoffizielle Lernkarten für die AP1 der IT-Berufe, automatisch geprüft.">
+<style>
+:root{--bg:#f7f7f5;--card:#fff;--text:#1d1d1f;--muted:#5f6368;--line:#e3e3e0;--accent:#1f6feb;--accent-text:#fff;--ok:#1a7f37;--warn-bg:#fff8e1}
+@media (prefers-color-scheme:dark){:root{--bg:#121314;--card:#1c1d1f;--text:#ececec;--muted:#a0a4a8;--line:#2e3033;--accent:#4c8dff;--accent-text:#0b0b0c;--ok:#3fb950;--warn-bg:#2a2614}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:760px;margin:0 auto;padding:40px 16px 64px}
+h1{font-size:clamp(1.7rem,5vw,2.3rem);line-height:1.2;margin:0 0 8px}
+h2{font-size:1.25rem;margin:40px 0 12px}
+.lead{color:var(--muted);margin:0 0 24px}
+.badge{display:inline-block;font-size:.8rem;border:1px solid var(--line);border-radius:999px;padding:2px 10px;margin:0 6px 6px 0;color:var(--muted)}
+.dl{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:24px 0 8px}
+.btn{display:inline-block;background:var(--accent);color:var(--accent-text);text-decoration:none;font-weight:600;padding:14px 22px;border-radius:10px;font-size:1.05rem}
+.btn:focus-visible{outline:3px solid var(--text);outline-offset:2px}
+.small{font-size:.9rem;color:var(--muted)}
+ol.steps{list-style:none;counter-reset:s;padding:0;margin:0;display:grid;gap:12px}
+ol.steps li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 16px 16px 60px;position:relative}
+ol.steps li::before{content:counter(s);position:absolute;left:16px;top:14px;width:30px;height:30px;border-radius:50%;background:var(--accent);color:var(--accent-text);display:grid;place-items:center;font-weight:700}
+.box{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
+.note{background:var(--warn-bg);border-radius:12px;padding:14px 16px}
+ul.check{padding-left:0;list-style:none}ul.check li{padding-left:28px;position:relative;margin:6px 0}ul.check li::before{content:"✓";position:absolute;left:4px;color:var(--ok);font-weight:700}
+a{color:var(--accent)}
+code{font-size:.9em;word-break:break-all}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);font-size:.9rem;color:var(--muted)}
+</style>
+</head>
+<body>
+<main>
+  <h1>AP1 FI ab 2025 – Anki-Karten</h1>
+  <p class="lead">342 Lernkarten für die Abschlussprüfung Teil 1 der IT-Berufe, sortiert in 13 Themen nach dem Prüfungskatalog, der seit Frühjahr 2025 gilt.</p>
+  <span class="badge">inoffiziell</span><span class="badge">kostenlos</span><span class="badge">automatisch geprüft</span><span class="badge">CC BY-SA 4.0</span>
+
+  <div class="dl">
+    <a class="btn" href="https://github.com/sj-data-lab/ap1-fi-anki/releases/latest/download/AP1_FI_ab_2025_inoff.apkg">Karten herunterladen (.apkg)</a>
+    <span class="small">immer die neueste Version · ca. 70 KB</span>
+  </div>
+
+  <h2>So kommst du zu den Karten</h2>
+  <ol class="steps">
+    <li><strong>Anki installieren</strong>, falls noch nicht vorhanden: <a href="https://apps.ankiweb.net/">apps.ankiweb.net</a>. Laut Anki-Website kostenlos für Windows, Mac und Linux sowie für Android (AnkiDroid). Die iPhone-App AnkiMobile ist kostenpflichtig.</li>
+    <li><strong>Datei herunterladen</strong> über den blauen Button oben.</li>
+    <li><strong>Datei öffnen:</strong> am PC doppelklicken oder in Anki <em>Datei → Importieren</em>. Am Handy die Datei antippen und mit AnkiDroid oder AnkiMobile öffnen. Fertig, die Karten erscheinen als Stapel „AP1 FI ab 2025 (inoff.)“.</li>
+  </ol>
+
+  <h2>Gut zu wissen</h2>
+  <div class="box">
+    <p style="margin-top:0"><strong>Neue Version?</strong> Herunterladen und normal importieren. Anki aktualisiert dann die geänderten Karten, dein Lernstand bleibt erhalten (am PC getestet). Das klappt, weil jede Karte ihre Kennung behält und die neue Datei neuer ist. Nur verschobene Karten bleiben bei dir im alten Unterstapel.</p>
+    <p><strong>Unterstapel 13?</strong> Er heißt jetzt „Teil 2 oder Katalogstatus ungeklärt“: SQL und RAID gehören laut IHK nur noch zu Teil 2, bei anderen Themen ist die Streichung nicht amtlich bestätigt. Nicht einfach weglassen. Details in der <a href="https://github.com/sj-data-lab/ap1-fi-anki/blob/main/pruefung/STOFFZUORDNUNG.md">Stoffzuordnung</a>.</p>
+    <p style="margin-bottom:0"><strong>Fehler gefunden?</strong> <a href="https://github.com/sj-data-lab/ap1-fi-anki/issues/new/choose">Hier melden</a> (kostenloses GitHub-Konto nötig) oder einfach im Kurs Bescheid sagen.</p>
+  </div>
+
+  <h2>Was automatisch geprüft wird</h2>
+  <p>Die Datei wird nicht von Hand hochgeladen. GitHub baut sie aus der lesbaren Kartenliste und prüft sie dabei:</p>
+  <ul class="check">
+    <li>Das Paket enthält nur das feste Format: keine Mediendateien, kein Programmcode in Karten oder Vorlagen, keine externen Quellen</li>
+    <li>kein Text an versteckten Stellen, keine unsichtbaren Zeichen, keine Links</li>
+    <li>Suche nach bekannten Formulierungen, mit denen man KI-Programmen Anweisungen unterschiebt. Das ist eine Mustersuche, keine Garantie.</li>
+    <li>Gegenprobe: 29 absichtlich manipulierte Kopien müssen jedes Mal erkannt werden</li>
+  </ul>
+  <p class="small">Prüfsumme und Prüfprotokoll stehen bei jeder <a href="https://github.com/sj-data-lab/ap1-fi-anki/releases/latest">Version</a>. Einen Herkunftsnachweis von GitHub gibt es nur, wenn die Release-Notiz darauf verweist; Details im README. Alle Karten zum Durchlesen: <a href="https://github.com/sj-data-lab/ap1-fi-anki/blob/main/karten/karten.csv">Kartenliste</a>. Technische Details im <a href="https://github.com/sj-data-lab/ap1-fi-anki#readme">README</a>.</p>
+
+  <div class="note">
+    <strong>Hinweis:</strong> Inoffizielles Lernmaterial, mit KI-Unterstützung erstellt, kein Material der IHK. Ein Audit hat 77 Karten einzeln geprüft, die Befunde sind eingearbeitet; eine zweite KI-Prüfung fand keine weiteren Fehler. Für viele Karten steht der Einzelbeleg aus einer Quelle noch aus. Fehler sind möglich. Lernkarten aus fremden Quellen (auch diese) nicht ungeprüft an KI-Assistenten geben, die Zugriff auf Mails, Dateien oder Konten haben.
+  </div>
+
+  <footer>Diese Seite setzt keine Cookies, lädt keine fremden Schriften und zählt keine Besucher. Sie wird bei GitHub Pages gehostet, es gilt die <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement">Datenschutzerklärung von GitHub</a>.</footer>
+</main>
+</body>
+</html>

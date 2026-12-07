@@ -1,0 +1,17 @@
+{
+  "id": 1846290177,
+  "name": "AP1 Basis",
+  "felder": [
+    "Vorderseite",
+    "Rückseite",
+    "Thema"
+  ],
+  "vorlagen": [
+    {
+      "name": "Karte 1",
+      "vorderseite": "<div class=\"karte\"><div class=\"thema\">{{Thema}}</div><div class=\"frage\">{{Vorderseite}}</div></div>",
+      "rueckseite": "<div class=\"karte\"><div class=\"thema\">{{Thema}}</div><div class=\"frage frage-klein\">{{Vorderseite}}</div><hr id=\"answer\"><div class=\"antwort\">{{Rückseite}}</div></div>"
+    }
+  ],
+  "css": ".card{--text:#1f2328;--muted:#59606c;--accent:#2563c9;--line:#d6d9de;--bg:#fafaf7;\nfont-family:system-ui,-apple-system,\"Segoe UI\",Roboto,\"Helvetica Neue\",Arial,sans-serif;\nfont-size:20px;line-height:1.5;color:var(--text);background:var(--bg);text-align:left}\n.nightMode.card,.nightMode .card,.night_mode .card{--text:#e7e7e4;--muted:#a9b0bb;--accent:#79a7ff;--line:#3a3d43;--bg:#1d1e21}\n.karte{max-width:34em;margin:0 auto;padding:12px 16px}\n.thema{font-size:.7em;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);margin-bottom:.8em}\n.frage{font-size:1.15em;font-weight:600;line-height:1.35}\n.frage-klein{font-size:.9em;font-weight:500;color:var(--muted)}\n#answer{border:0;border-top:1px solid var(--line);margin:1em 0}\n.antwort>b:first-child{display:block;font-size:1.08em;line-height:1.4;border-left:3px solid var(--accent);padding-left:.55em;margin-bottom:.5em}\n.antwort i{display:block;font-style:normal;color:var(--muted);margin-top:.5em}"
+}

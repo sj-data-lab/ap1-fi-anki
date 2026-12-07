@@ -1,0 +1,27 @@
+name: Fehler in einer Karte
+description: Eine Antwort ist falsch, ungenau oder veraltet.
+title: "Fehler: "
+labels: ["fehler"]
+body:
+  - type: input
+    id: vorderseite
+    attributes:
+      label: Vorderseite der Karte
+      description: Einfach die Frage aus Anki hineinkopieren.
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Was stimmt nicht?
+    validations:
+      required: true
+  - type: textarea
+    id: vorschlag
+    attributes:
+      label: Wie wäre es richtig?
+  - type: input
+    id: quelle
+    attributes:
+      label: Quelle (falls vorhanden)
+      description: z. B. Norm, Gesetz, Lehrbuch mit Seite, Link

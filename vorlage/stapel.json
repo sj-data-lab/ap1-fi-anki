@@ -1,0 +1,59 @@
+{
+  "hauptstapel": "AP1 FI ab 2025 (inoff.)",
+  "paketname": "AP1_FI_ab_2025_inoff",
+  "zeitstempel": 1796533200,
+  "unterstapel": [
+    {
+      "id": 2059400110,
+      "name": "01 Projektmanagement & Prozesse"
+    },
+    {
+      "id": 2059400111,
+      "name": "02 Wirtschaft & Kalkulation"
+    },
+    {
+      "id": 2059400112,
+      "name": "03 Kommunikation, Beratung & Präsentation"
+    },
+    {
+      "id": 2059400113,
+      "name": "04 Hardware & Energie"
+    },
+    {
+      "id": 2059400114,
+      "name": "05 Software, Betriebssysteme & Cloud"
+    },
+    {
+      "id": 2059400115,
+      "name": "06 Netzwerke & Protokolle"
+    },
+    {
+      "id": 2059400116,
+      "name": "07 IT-Sicherheit"
+    },
+    {
+      "id": 2059400117,
+      "name": "08 Datenschutz & Recht"
+    },
+    {
+      "id": 2059400118,
+      "name": "09 Qualitätsmanagement"
+    },
+    {
+      "id": 2059400119,
+      "name": "10 Programmierung & Modellierung"
+    },
+    {
+      "id": 2059400120,
+      "name": "11 Verträge, Rollout & Abnahme"
+    },
+    {
+      "id": 2059400121,
+      "name": "12 Künstliche Intelligenz (Grundlagen)"
+    },
+    {
+      "id": 2059400122,
+      "name": "13 Teil 2 oder Katalogstatus ungeklärt"
+    }
+  ]
+}
