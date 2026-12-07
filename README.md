@@ -2,12 +2,14 @@
 
 342 Lernkarten für die **Abschlussprüfung Teil 1 (AP1)** der IT-Berufe, sortiert in 13 Themen. Die Karten folgen dem Prüfungskatalog, der seit Frühjahr 2025 gilt. Kostenlos, zum Lernen mit der App [Anki](https://apps.ankiweb.net).
 
+**Direkt zum Download:** [sj-data-lab.github.io/ap1-fi-anki](https://sj-data-lab.github.io/ap1-fi-anki/)
+
 > **Inoffiziell und mit KI erstellt.** Karten, Prüfungen und Texte wurden mit KI-Modellen erstellt und geprüft, u. a. mit Claude (Anthropic). Kein Material der IHK. Die Karten können Fehler enthalten. Im Zweifel gilt, was im Unterricht und im Lehrbuch steht. Wie gut die Karten geprüft sind, steht [weiter unten](#wie-zuverlässig-sind-die-karten).
 
 ## So kommst du zu den Karten
 
 1. **Anki installieren:** [apps.ankiweb.net](https://apps.ankiweb.net). Kostenlos für Windows, Mac, Linux und Android (AnkiDroid). Die iPhone-App AnkiMobile kostet Geld.
-2. **Datei herunterladen:** Unter **[Releases](../../releases/latest)** auf `AP1_FI_ab_2025_inoff.apkg` klicken.
+2. **Datei herunterladen:** [AP1_FI_ab_2025_inoff.apkg](https://github.com/sj-data-lab/ap1-fi-anki/releases/latest/download/AP1_FI_ab_2025_inoff.apkg) (immer die neueste Version, ohne Anmeldung).
 3. **Öffnen:** Am PC doppelklicken oder in Anki *Datei → Importieren*. Am Handy die Datei antippen und mit Anki öffnen.
 
 Danach erscheint der Stapel „AP1 FI ab 2025 (inoff.)“ mit 13 Unterstapeln.
@@ -38,14 +40,14 @@ Danach erscheint der Stapel „AP1 FI ab 2025 (inoff.)“ mit 13 Unterstapeln.
 
 **Wie geprüft wurde**
 
-- **Einzeln geprüft oder mit Quelle belegt: 203 von 342 Karten.** Ein Audit hat Karten einzeln bewertet. Dabei waren 4 Karten fachlich falsch, 11 ungenau und 2 im falschen Thema. Alle sind korrigiert. Für 165 Karten mit Zahlen, Werten und Aufzählungen wurde zusätzlich je eine Quelle gesucht und die Aussage abgeglichen (Dezember 2026). Den Stand jeder einzelnen Karte zeigt die Liste [`kartenstatus.csv`](pruefung/kartenstatus.csv).
+- **Alle 342 Karten einzeln durchgesehen, 203 davon mit Audit oder Quelle belegt.** Ein Audit hat Karten einzeln bewertet. Dabei waren 4 Karten fachlich falsch, 11 ungenau und 2 im falschen Thema. Alle sind korrigiert. Für 165 Karten mit Zahlen, Werten und Aufzählungen wurde zusätzlich je eine Quelle gesucht und die Aussage abgeglichen (Dezember 2026). Die übrigen 139 Karten hat eine KI einzeln durchgesehen. Dabei wurden 3 Karten präzisiert, Fehler fanden sich keine. Den Stand jeder einzelnen Karte zeigt die Liste [`kartenstatus.csv`](pruefung/kartenstatus.csv).
 - **Zweiter Durchgang über alle Karten:** Eine weitere, unabhängige KI-Prüfung hat keine zusätzlichen Fehler gefunden.
 - **Eigene Formulierungen:** Alle Karten wurden mit einem Lehrbuch abgeglichen. Keine Karte übernimmt eine Folge von 8 Wörtern wörtlich.
 - **Technik:** Die Datei wird automatisch aus einer lesbaren Kartenliste gebaut und dabei geprüft. Sie enthält nur Text, keine Programme, Bilder oder Links. Ob die Prüfung funktioniert, wird jedes Mal mit 29 absichtlich manipulierten Testdateien kontrolliert. Einzelheiten: [TECHNIK.md](TECHNIK.md).
 
 **Grenzen**
 
-- **139 Karten sind noch nicht einzeln belegt.** Sie sind nicht unbedingt falsch, aber auch nicht nachgewiesen richtig.
+- **139 Karten haben keine eigene Quelle.** Sie wurden nur von einer KI durchgesehen, nicht mit einer Quelle abgeglichen.
 - **Bisher hat keine Lehrkraft und kein IHK-Prüfer die Karten durchgesehen.** Die Prüfungen ersetzen keine Prüfung durch Fachleute.
 - **Der amtliche Prüfungskatalog lag nicht vor.** Welche Themen genau zur AP1 gehören, ist nur für einen Teil über die IHK belegt.
 - **8 Karten** stützen sich auf Normen, deren Originaltext nicht eingesehen wurde.
