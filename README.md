@@ -40,14 +40,14 @@ Danach erscheint der Stapel „AP1 FI ab 2025 (inoff.)“ mit 13 Unterstapeln.
 
 **Wie geprüft wurde**
 
-- **Alle 342 Karten einzeln durchgesehen, 203 davon mit Audit oder Quelle belegt.** Ein Audit hat Karten einzeln bewertet. Dabei waren 4 Karten fachlich falsch, 11 ungenau und 2 im falschen Thema. Alle sind korrigiert. Für 165 Karten mit Zahlen, Werten und Aufzählungen wurde zusätzlich je eine Quelle gesucht und die Aussage abgeglichen (Dezember 2026). Die übrigen 139 Karten hat eine KI einzeln durchgesehen. Dabei wurden 3 Karten präzisiert, Fehler fanden sich keine. Den Stand jeder einzelnen Karte zeigt die Liste [`kartenstatus.csv`](pruefung/kartenstatus.csv).
+- **Jede der 342 Karten ist einzeln geprüft und mit einer Quelle belegt.** Ein Audit hat Karten einzeln bewertet. Dabei waren 4 Karten fachlich falsch, 11 ungenau und 2 im falschen Thema. Alle sind korrigiert. Für 165 Karten mit Zahlen, Werten und Aufzählungen wurde zusätzlich je eine Quelle gesucht und die Aussage abgeglichen (Dezember 2026). Für die übrigen 139 Karten wurde im Dezember 2026 ebenfalls je eine Quelle gesucht (meist Wikipedia, dazu BSI, Bundesnetzagentur, Scrum Guide und Hochschulskripte). Dabei wurden 6 Karten präzisiert. Bei 30 dieser Karten deckt die Quelle nur einen Teil der Stichpunkte ab. Den Stand jeder einzelnen Karte zeigt die Liste [`kartenstatus.csv`](pruefung/kartenstatus.csv).
 - **Zweiter Durchgang über alle Karten:** Eine weitere, unabhängige KI-Prüfung hat keine zusätzlichen Fehler gefunden.
 - **Eigene Formulierungen:** Alle Karten wurden mit einem Lehrbuch abgeglichen. Keine Karte übernimmt eine Folge von 8 Wörtern wörtlich.
 - **Technik:** Die Datei wird automatisch aus einer lesbaren Kartenliste gebaut und dabei geprüft. Sie enthält nur Text, keine Programme, Bilder oder Links. Ob die Prüfung funktioniert, wird jedes Mal mit 29 absichtlich manipulierten Testdateien kontrolliert. Einzelheiten: [TECHNIK.md](TECHNIK.md).
 
 **Grenzen**
 
-- **139 Karten haben keine eigene Quelle.** Sie wurden nur von einer KI durchgesehen, nicht mit einer Quelle abgeglichen.
+- **Quellen gesucht und abgeglichen hat eine KI.** Viele Belege stammen aus Wikipedia, nicht aus Fachbüchern. Wo eine Quelle nur einen Teil einer Karte deckt, steht das in der Liste als „BELEGT_TEILWEISE“.
 - **Bisher hat keine Lehrkraft und kein IHK-Prüfer die Karten durchgesehen.** Die Prüfungen ersetzen keine Prüfung durch Fachleute.
 - **Der amtliche Prüfungskatalog lag nicht vor.** Welche Themen genau zur AP1 gehören, ist nur für einen Teil über die IHK belegt.
 - **8 Karten** stützen sich auf Normen, deren Originaltext nicht eingesehen wurde.
