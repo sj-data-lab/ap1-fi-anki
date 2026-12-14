@@ -16,7 +16,13 @@ on:
     branches: [main]
     tags: ["v*"]
   pull_request:
+  release:
+    types: [published]
   workflow_dispatch:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: false
 
 permissions: {}
 
@@ -136,5 +142,12 @@ jobs:
             echo
             echo "Prüfprotokoll dieses Laufs: ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}"
           } > notes.md
-          gh release create "$TAG" "dist/$PAKET" dist/SHA256SUMS.txt dist/Pruefbericht.txt \
-            --title "AP1 FI ab 2025 (inoff.) $TAG" --notes-file notes.md
+          # Wurde die Version über die GitHub-Oberfläche angelegt, gibt es das
+          # Release schon: dann nur die geprüften Dateien anhängen und die Notiz setzen.
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" "dist/$PAKET" dist/SHA256SUMS.txt dist/Pruefbericht.txt --clobber
+            gh release edit "$TAG" --notes-file notes.md
+          else
+            gh release create "$TAG" "dist/$PAKET" dist/SHA256SUMS.txt dist/Pruefbericht.txt \
+              --title "AP1 FI ab 2025 (inoff.) $TAG" --notes-file notes.md
+          fi
