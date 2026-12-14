@@ -14,7 +14,7 @@
 
 Danach erscheint der Stapel „AP1 FI ab 2025 (inoff.)“ mit 13 Unterstapeln.
 
-**Neue Version?** Einfach genauso herunterladen und importieren. Geänderte Karten werden aktualisiert, dein Lernstand bleibt erhalten. Das ist am PC getestet, auf dem Handy noch nicht.
+**Neue Version?** Einfach genauso herunterladen und importieren. Geänderte Karten werden aktualisiert, dein Lernstand bleibt erhalten.
 
 ## Die 13 Themen
 
@@ -51,7 +51,6 @@ Danach erscheint der Stapel „AP1 FI ab 2025 (inoff.)“ mit 13 Unterstapeln.
 - **Bisher hat keine Lehrkraft und kein IHK-Prüfer die Karten durchgesehen.** Die Prüfungen ersetzen keine Prüfung durch Fachleute.
 - **Der amtliche Prüfungskatalog lag nicht vor.** Welche Themen genau zur AP1 gehören, ist nur für einen Teil über die IHK belegt.
 - **8 Karten** stützen sich auf Normen, deren Originaltext nicht eingesehen wurde.
-- **Handy:** Der Import auf Android und iPhone ist nicht getestet.
 
 ## Fehler gefunden?
 

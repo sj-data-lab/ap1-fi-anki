@@ -18,7 +18,7 @@ Bau, Prüfung und Gegenprobe laufen bei jedem Push und Pull Request. Ein Release
 **Wann es einen Herkunftsnachweis gibt.** GitHub bietet Attestierungen im kostenlosen Plan nur für öffentliche Repositories an. In einem privaten Repository schlägt der Schritt fehl, und dann entsteht bewusst kein Release. Ob eine Version attestiert ist, erkennst du daran, dass die Release-Notiz auf die Attestierung verweist und `gh attestation verify` (siehe unten) für genau deine Datei Erfolg meldet.
 
 ## Update ohne Verlust des Lernstands
-Anki aktualisiert eine Karte beim normalen Import, wenn drei Dinge zutreffen: Die Karte hat dieselbe Kennung (GUID), der Notiztyp ist unverändert, und die Karte in der Datei ist neuer als deine. So ist dieser Stapel gebaut. Fälligkeit, Intervall und Wiederholungen bleiben erhalten. Gemessen mit [`tests/importtest.py`](tests/importtest.py) über die Import-Funktion von Anki (Python-Paket), Ergebnisse in [`pruefung/ABNAHME.md`](pruefung/ABNAHME.md). AnkiDroid und AnkiMobile sind nicht getestet.
+Anki aktualisiert eine Karte beim normalen Import, wenn drei Dinge zutreffen: Die Karte hat dieselbe Kennung (GUID), der Notiztyp ist unverändert, und die Karte in der Datei ist neuer als deine. So ist dieser Stapel gebaut. Fälligkeit, Intervall und Wiederholungen bleiben erhalten. Gemessen mit [`tests/importtest.py`](tests/importtest.py) über die Import-Funktion von Anki (Python-Paket), Ergebnisse in [`pruefung/ABNAHME.md`](pruefung/ABNAHME.md).
 
 Ab Anki 23.10 gibt es beim Import die Wahl, Notizen *immer* oder *nie* zu aktualisieren. „Immer“ überschreibt auch eigene Änderungen. Für diesen Stapel ist das nicht nötig.
 

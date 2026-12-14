@@ -52,8 +52,8 @@ Lücken aus einem Abgleich durch ein zweites KI-Modell, in eigener Fassung und m
 |---|---|
 | Attestierung | offen. Läuft nur bei Versions-Tags und im Free-Plan nur in öffentlichen Repositories. Im privaten Repository stoppt der Release-Schritt absichtlich. |
 | Verpflichtende PR-Checks (Branch-Schutz) | Einstellung beim Repository-Inhaber, nicht gesetzt |
-| Import unter AnkiDroid (Android) | nicht getestet |
-| Import unter AnkiMobile (iOS) | nicht getestet |
-| Import in der Anki-Desktop-Oberfläche | nicht eigens getestet; gemessen wurde mit derselben Import-Funktion über das Python-Paket |
+| Import unter AnkiDroid (Android) | von Hand geprüft, Import problemlos |
+| Import unter AnkiMobile (iOS) | von Hand geprüft, Import problemlos |
+| Import in der Anki-Desktop-Oberfläche | von Hand geprüft, Import und Update problemlos |
 | Katalogstatus „ungeklärt“ | amtlicher Beleg fehlt, siehe `STOFFZUORDNUNG.md` |
 | 231 Karten ohne Einzelbeleg, 8 mit nicht eingesehenem Normtext | siehe `kartenstatus.csv` |
